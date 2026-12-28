@@ -1,0 +1,9 @@
+{
+  "questions": [
+    {"question": "What is the colour of Nigeria's flag? ", "answer": "green and white"},
+    {"question": "What is the largest animal in the world? ", "answer": "blue whale"},
+    {"question": "What is the smallest seed in the world? ", "answer": "orchid"},
+    {"question": "20 + 30 = ? ", "answer": "50"},
+    {"question": "Who is the current president of Nigeria? ", "answer": "Bola Ahmed Tinubu"}
+  ]
+}
